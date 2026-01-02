@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Minimalist, Content-First Palette */
+  --background: 0 0% 100%;       /* #FFFFFF */
+  --foreground: 0 0% 10%;        /* #1A1A1A */
+  
+  --primary: 0 0% 10%;           /* #1A1A1A - Dark, authoritative */
+  --primary-foreground: 0 0% 98%;/* #FAFAFA */
+  
+  --secondary: 0 0% 96%;         /* #F5F5F5 - Light gray for cards/backgrounds */
+  --secondary-foreground: 0 0% 20%;
+  
+  --muted: 0 0% 96%;
+  --muted-foreground: 0 0% 45%;  /* #737373 */
+  
+  --accent: 210 20% 96%;
+  --accent-foreground: 0 0% 10%;
+  
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+
+  --border: 0 0% 90%;            /* #E5E5E5 */
+  --input: 0 0% 90%;
+  --ring: 0 0% 10%;
+  
+  --radius: 0rem; /* Sharp edges for that editorial look, or slight rounded for modern feel. Let's go slight. */
+
+  /* Typography */
+  --font-sans: 'DM Sans', sans-serif;
+  --font-serif: 'Lora', serif;
+  --font-display: 'Playfair Display', serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-black selection:text-white;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply font-bold tracking-tight text-foreground;
+  }
+  
+  /* Refined typography classes for editorial feel */
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Custom Utilities for that "Premium Blog" feel */
+@layer components {
+  .container-wide {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .container-content {
+    @apply max-w-3xl mx-auto px-4 sm:px-6;
+  }
+
+  .nav-link {
+    @apply text-sm font-medium text-muted-foreground hover:text-primary transition-colors duration-200;
+  }
+  
+  .nav-link.active {
+    @apply text-primary font-semibold;
+  }
+}

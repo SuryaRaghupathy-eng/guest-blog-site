@@ -1,0 +1,154 @@
+Build a fully functional, production-ready blogging website using Next.js (latest stable, App Router).
+
+STACK (MANDATORY)
+
+Next.js (App Router)
+
+TypeScript
+
+Tailwind CSS
+
+Markdown-based content system (no external CMS)
+
+GOAL
+
+Generate a complete blog website that runs immediately after install — no missing files, no TODOs.
+
+DESIGN
+
+Clean, professional blog theme (Medium / Ghost-style)
+
+Content-first layout
+
+Excellent readability (wide margins, good line height)
+
+Neutral colours (white, light grey, dark text)
+
+Fully responsive
+
+NO animations, NO heavy UI libraries
+
+SITE STRUCTURE (MUST MATCH EXACTLY)
+/
+/blog
+/blog/[slug]
+/category/[category]
+/about
+/contact
+
+BLOG CATEGORIES (FIXED)
+
+Technology
+
+Lifestyle
+
+Business
+
+Education
+
+Real Estate
+
+HEADER & NAVIGATION
+
+Sticky header
+
+Logo text on left
+
+Category links in header:
+Technology | Lifestyle | Business | Education | Real Estate
+
+Mobile-friendly menu
+
+BLOG SYSTEM (IMPORTANT)
+
+Blog posts stored as Markdown files
+
+Each post MUST include frontmatter:
+
+title
+
+slug
+
+description
+
+category
+
+author
+
+date
+
+featuredImage
+
+Posts rendered using dynamic routes
+
+Category pages must automatically filter posts
+
+CONTENT (MANDATORY)
+
+Create at least 2 sample posts per category
+
+Content should be realistic (not lorem ipsum)
+
+Categories must reflect content correctly
+
+SEO (MANDATORY)
+
+Use Next.js Metadata API
+
+Dynamic title and description per page
+
+Proper semantic HTML (main, article, section)
+
+SEO-friendly URLs
+
+Open Graph meta tags
+
+PERFORMANCE
+
+Use next/image
+
+Static generation (generateStaticParams)
+
+Optimised fonts
+
+COMPONENTS (MUST CREATE)
+
+Header
+
+Footer
+
+PostCard
+
+CategoryBadge
+
+FOOTER
+
+Copyright text
+
+Category links
+
+STYLING
+
+Tailwind CSS only
+
+Global typography styles
+
+Clean blog layout
+
+DELIVERABLE (VERY IMPORTANT)
+
+Project must run with:
+
+npm install
+npm run dev
+
+
+No missing imports
+
+No placeholder TODO comments
+
+No broken routes
+
+FINAL STEP
+
+After building the site, ensure it renders correctly on the homepage with posts visible.
